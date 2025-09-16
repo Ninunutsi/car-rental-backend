@@ -1,0 +1,31 @@
+﻿id,brand,model,license_plate_no,year,body_color,body_type,engine_capacity,engine_power,fuel,tank_size,fuel_consumption,transmission,drive,abs,ebd,esp,driving_license_category,seats,number_of_doors,air_conditioning,interior,roof,powered_windows,airbags,side_wheel,cruise_control,rear_view_camera,parking_assist,thumbnail_url
+1,Toyota,Camry,GHI4567,2020,Silver,Sedan,2.5,203,Petrol,60,7.8,Automatic,FWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image1.jpg
+2,Honda,CR-V,JKL8910,2019,White,SUV,1.5,190,Petrol,57,7.0,Automatic,AWD,True,True,True,B,5,5,Automatic,Cloth,Hardtop,4,6,Full,True,True,False,http://example.com/image2.jpg
+3,Ford,Escape,MNO1234,2018,Blue,SUV,2.0,245,Petrol,61,9.1,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,6,Temporary,True,True,False,http://example.com/image3.jpg
+4,Nissan,Altima,PQR5678,2017,Gray,Sedan,2.5,182,Petrol,68,8.5,Automatic,FWD,True,True,True,B,5,4,Manual,Cloth,Hardtop,4,6,Full,True,False,False,http://example.com/image4.jpg
+5,Chevrolet,Malibu,STU9012,2021,Black,Sedan,1.5,160,Petrol,49,6.7,Automatic,FWD,True,True,True,B,5,4,Automatic,Cloth,Hardtop,4,8,Temporary,True,True,False,http://example.com/image5.jpg
+6,BMW,3 Series,VWX3456,2019,White,Sedan,2.0,255,Petrol,59,7.4,Automatic,RWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image6.jpg
+7,Mercedes-Benz,C-Class,YZA7890,2018,Silver,Sedan,2.0,255,Petrol,66,7.5,Automatic,RWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image7.jpg
+8,Audi,A4,BCD1234,2020,Red,Sedan,2.0,248,Petrol,54,7.8,Automatic,AWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image8.jpg
+9,Volkswagen,Golf,EFG5678,2017,Blue,Hatchback,1.4,147,Petrol,50,6.0,Automatic,FWD,True,True,True,B,5,5,Manual,Cloth,Hardtop,4,6,Temporary,True,False,False,http://example.com/image9.jpg
+10,Hyundai,Elantra,HIJ9012,2016,Gray,Sedan,2.0,147,Petrol,53,7.0,Automatic,FWD,True,True,True,B,5,4,Automatic,Cloth,Hardtop,4,6,Temporary,False,False,False,http://example.com/image10.jpg
+11,Kia,Sportage,KLM3456,2019,White,SUV,2.4,181,Petrol,62,9.0,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,6,Full,True,True,False,http://example.com/image11.jpg
+12,Subaru,Forester,NOP7890,2018,Green,SUV,2.5,182,Petrol,63,8.0,Automatic,AWD,True,True,True,B,5,5,Automatic,Cloth,Sunroof,4,8,Full,True,True,False,http://example.com/image12.jpg
+13,Toyota,RAV4,QRS1234,2021,Black,SUV,2.5,203,Hybrid,55,6.0,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image13.jpg
+14,Honda,Accord,TUV5678,2019,Silver,Sedan,1.5,192,Petrol,56,7.2,Automatic,FWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Temporary,True,True,True,http://example.com/image14.jpg
+15,Ford,Focus,WXY9012,2018,Blue,Hatchback,2.0,160,Petrol,52,7.6,Manual,FWD,True,True,True,B,5,5,Manual,Cloth,Hardtop,4,6,Temporary,False,False,False,http://example.com/image15.jpg
+16,Nissan,Rogue,ZAB3456,2020,White,SUV,2.5,170,Petrol,55,8.1,Automatic,AWD,True,True,True,B,5,5,Automatic,Cloth,Sunroof,4,6,Full,True,True,False,http://example.com/image16.jpg
+17,Chevrolet,Equinox,CDE7890,2019,Red,SUV,1.5,170,Petrol,56,7.9,Automatic,FWD,True,True,True,B,5,5,Automatic,Cloth,Hardtop,4,6,Temporary,True,True,False,http://example.com/image17.jpg
+18,BMW,X3,FGH1234,2018,Silver,SUV,2.0,248,Petrol,65,8.3,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image18.jpg
+19,Mercedes-Benz,GLC,IJK5678,2020,Black,SUV,2.0,255,Petrol,66,8.0,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image19.jpg
+20,Audi,Q5,LMN9012,2019,Gray,SUV,2.0,248,Petrol,70,8.5,Automatic,AWD,True,True,True,B,5,5,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image20.jpg
+21,Volkswagen,Tiguan,OPQ3456,2018,Blue,SUV,2.0,184,Petrol,60,8.1,Automatic,AWD,True,True,True,B,7,5,Automatic,Cloth,Sunroof,4,6,Temporary,True,True,False,http://example.com/image21.jpg
+22,Hyundai,Tucson,RST7890,2017,White,SUV,2.0,164,Petrol,62,9.4,Automatic,FWD,True,True,True,B,5,5,Automatic,Cloth,Hardtop,4,6,Temporary,True,True,False,http://example.com/image22.jpg
+23,Kia,Optima,UVW1234,2016,Black,Sedan,2.4,185,Petrol,70,8.2,Automatic,FWD,True,True,True,B,5,4,Automatic,Cloth,Hardtop,4,6,Temporary,True,False,False,http://example.com/image23.jpg
+24,Subaru,Impreza,XYZ5678,2021,Red,Sedan,2.0,152,Petrol,50,7.5,Automatic,AWD,True,True,True,B,5,4,Automatic,Cloth,Sunroof,4,6,Temporary,True,True,False,http://example.com/image24.jpg
+25,Toyota,Corolla,ABC9012,2017,Silver,Sedan,1.8,132,Petrol,50,6.5,Automatic,FWD,True,True,True,B,5,4,Manual,Cloth,Hardtop,4,6,Temporary,False,False,False,http://example.com/image25.jpg
+26,Honda,Civic,DEF3456,2018,Blue,Sedan,2.0,158,Petrol,46,7.1,Manual,FWD,True,True,True,B,5,4,Manual,Cloth,Hardtop,4,6,Temporary,False,False,False,http://example.com/image26.jpg
+27,Ford,Fiesta,GHI7890,2015,Yellow,Hatchback,1.6,120,Petrol,43,5.9,Manual,FWD,True,True,True,B,5,5,Manual,Cloth,Hardtop,4,6,None,False,False,False,http://example.com/image27.jpg
+28,Nissan,Sentra,JKL1234,2016,Gray,Sedan,1.8,130,Petrol,50,7.0,Automatic,FWD,True,True,True,B,5,4,Manual,Cloth,Hardtop,4,6,Temporary,False,False,False,http://example.com/image28.jpg
+29,Chevrolet,Impala,MNO5678,2017,White,Sedan,3.6,305,Petrol,70,10.0,Automatic,FWD,True,True,True,B,5,4,Automatic,Leather,Hardtop,4,8,Full,True,True,True,http://example.com/image29.jpg
+30,BMW,5 Series,PQR9012,2021,Black,Sedan,2.0,248,Petrol,68,7.9,Automatic,RWD,True,True,True,B,5,4,Automatic,Leather,Sunroof,4,8,Full,True,True,True,http://example.com/image30.jpg

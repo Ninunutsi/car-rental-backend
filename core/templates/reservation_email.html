@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental Voucher</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+        }
+        table {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #fff;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #ddd;
+        }
+        .header {
+            text-align: center;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 20px 10px;
+        }
+        .logo {
+            max-width: 200px;
+            height: auto;
+            display: block;
+        }
+        .header-table {
+            width: 100%;
+            text-align: center;
+        }
+        .header-table td {
+            vertical-align: middle;
+            padding: 0px;
+        }
+        .header-left {
+            text-align: left;
+        }
+        .header-right {
+            text-align: right;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        .details th, .details td {
+            text-align: left;
+            padding: 8px;
+            border: none;
+        }
+        .footer td {
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+            padding: 20px 10px;
+        }
+        @media screen and (max-width: 600px) {
+            table {
+                width: 100%;
+            }
+            td {
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>
+                <table class="header-table">
+                    <tr>
+                        <td class="header-left"><img src="https://res.cloudinary.com/drzkokqus/image/upload/v1739709151/kl424b2lhvx7mzeyg76x.jpg" alt="Company Logo" class="logo"></td>
+                        <td class="header-right">Rental Voucher #{{ reservation.id }}</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td class="section-title">Pick Up</td>
+        </tr>
+        <tr>
+            <td>{{ reservation.pick_up_place }} {{ reservation.start_date }}<br>{{ reservation.pick_up_address }} {{ reservation.pick_up_time }}</td>
+        </tr>
+        <tr>
+            <td class="section-title">Drop Off</td>
+        </tr>
+        <tr>
+            <td>{{ reservation.drop_off_place }} {{ reservation.end_date }}<br>{{ reservation.drop_off_address }} {{ reservation.dropoff_time }}</td>
+        </tr>
+        <tr>
+            <td class="section-title">Car Details</td>
+        </tr>
+        <tr>
+            <td>
+                <table class="details">
+                    <tr><th>Model:</th><td>{{ reservation.car }}</td></tr>
+                    <tr><th>Year:</th><td>{{ reservation.year }}</td></tr>
+                    <tr><th>Gearbox:</th><td>{{ reservation.transmission }}</td></tr>
+                    <tr><th>Mileage Limit:</th><td>{% if reservation.car.requirements.mileage_limit == 0 %}No{% else %}{{ reservation.car.requirements.mileage_limit }} km{% endif %}</td></tr>
+                    <tr><th>Fuel:</th><td>{{ reservation.fuel }}</td></tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td class="section-title">Client Details</td>
+        </tr>
+        <tr>
+            <td>
+                <table class="details">
+                    <tr><th>Name:</th><td>{{ reservation.customer.full_name }}</td></tr>
+                    <tr><th>Birthdate:</th><td>{{ reservation.customer.date_of_birth }}</td></tr>
+                    <tr><th>Email:</th><td>{{ reservation.customer.email }}</td></tr>
+                    <tr><th>Phone:</th><td>{{ reservation.customer.contact_phone_number }}, {{ reservation.customer.additional_phone_number }}</td></tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td class="section-title">Cost Details</td>
+        </tr>
+        <tr>
+            <td>
+                <table class="details">
+                    <tr><th>Rental Cost ({{ rental_duration_days }} d.):</th><td>{{ reservation.rental_cost }}</td></tr>
+                    {% for service in reservation.reservationservices_set.all %}
+                    <tr><th>{{ service.service.service_name }} ({{ service.quantity }} q.):</th><td>{{ service.total_price }}</td></tr>
+                    {% endfor %}
+                    <tr><th>Total:</th><td>{{ reservation.total_service_fee }}</td></tr>
+                    <tr><th>Payment Method:</th><td>Cash</td></tr>
+                </table>
+            </td>
+        </tr>
+        <tr class="footer">
+            <td>Thank you for choosing our service. We look forward to serving you!</td>
+        </tr>
+    </table>
+</body>
+</html>

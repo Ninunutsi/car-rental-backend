@@ -1,0 +1,6 @@
+[MASTER]
+load-plugins=pylint_django
+django-settings-module=car_rental.settings
+
+[MESSAGES CONTROL]
+disable=W0707

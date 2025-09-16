@@ -1,0 +1,767 @@
+2025-09-16 19:42:41,844 INFO:Added new Cars: Toyota - Camry - GHI4567
+2025-09-16 19:42:41,844 INFO:Added new Cars: Honda - CR-V - JKL8910
+2025-09-16 19:42:41,845 INFO:Added new Cars: Ford - Escape - MNO1234
+2025-09-16 19:42:41,845 INFO:Added new Cars: Nissan - Altima - PQR5678
+2025-09-16 19:42:41,845 INFO:Added new Cars: Chevrolet - Malibu - STU9012
+2025-09-16 19:42:41,845 INFO:Added new Cars: BMW - 3 Series - VWX3456
+2025-09-16 19:42:41,845 INFO:Added new Cars: Mercedes-Benz - C-Class - YZA7890
+2025-09-16 19:42:41,845 INFO:Added new Cars: Audi - A4 - BCD1234
+2025-09-16 19:42:41,845 INFO:Added new Cars: Volkswagen - Golf - EFG5678
+2025-09-16 19:42:41,846 INFO:Added new Cars: Hyundai - Elantra - HIJ9012
+2025-09-16 19:42:41,846 INFO:Added new Cars: Kia - Sportage - KLM3456
+2025-09-16 19:42:41,846 INFO:Added new Cars: Subaru - Forester - NOP7890
+2025-09-16 19:42:41,846 INFO:Added new Cars: Toyota - RAV4 - QRS1234
+2025-09-16 19:42:41,846 INFO:Added new Cars: Honda - Accord - TUV5678
+2025-09-16 19:42:41,846 INFO:Added new Cars: Ford - Focus - WXY9012
+2025-09-16 19:42:41,846 INFO:Added new Cars: Nissan - Rogue - ZAB3456
+2025-09-16 19:42:41,847 INFO:Added new Cars: Chevrolet - Equinox - CDE7890
+2025-09-16 19:42:41,847 INFO:Added new Cars: BMW - X3 - FGH1234
+2025-09-16 19:42:41,847 INFO:Added new Cars: Mercedes-Benz - GLC - IJK5678
+2025-09-16 19:42:41,847 INFO:Added new Cars: Audi - Q5 - LMN9012
+2025-09-16 19:42:41,847 INFO:Added new Cars: Volkswagen - Tiguan - OPQ3456
+2025-09-16 19:42:41,847 INFO:Added new Cars: Hyundai - Tucson - RST7890
+2025-09-16 19:42:41,847 INFO:Added new Cars: Kia - Optima - UVW1234
+2025-09-16 19:42:41,847 INFO:Added new Cars: Subaru - Impreza - XYZ5678
+2025-09-16 19:42:41,848 INFO:Added new Cars: Toyota - Corolla - ABC9012
+2025-09-16 19:42:41,848 INFO:Added new Cars: Honda - Civic - DEF3456
+2025-09-16 19:42:41,848 INFO:Added new Cars: Ford - Fiesta - GHI7890
+2025-09-16 19:42:41,848 INFO:Added new Cars: Nissan - Sentra - JKL1234
+2025-09-16 19:42:41,848 INFO:Added new Cars: Chevrolet - Impala - MNO5678
+2025-09-16 19:42:41,849 INFO:Added new Cars: BMW - 5 Series - PQR9012
+2025-09-16 19:42:41,849 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,850 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,850 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,850 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,851 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,851 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,851 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,851 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,852 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,852 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,852 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,852 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,853 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,853 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,853 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,853 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,854 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,854 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,854 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,854 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,855 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,855 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,855 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,855 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,856 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,856 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,856 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,856 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,857 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,857 INFO:Added new MultimediaFeatures: _state, radio, audio_cd, mp3, usb, aux, bluetooth, car_id
+2025-09-16 19:42:41,857 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,858 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,858 INFO:Added new Requirements: Deposit: 400.00, Franchise: 900.00, Mileage Limit: 250
+2025-09-16 19:42:41,858 INFO:Added new Requirements: Deposit: 450.00, Franchise: 850.00, Mileage Limit: 200
+2025-09-16 19:42:41,858 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,859 INFO:Added new Requirements: Deposit: 600.00, Franchise: 1200.00, Mileage Limit: 200
+2025-09-16 19:42:41,859 INFO:Added new Requirements: Deposit: 600.00, Franchise: 1200.00, Mileage Limit: 200
+2025-09-16 19:42:41,859 INFO:Added new Requirements: Deposit: 600.00, Franchise: 1200.00, Mileage Limit: 200
+2025-09-16 19:42:41,859 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,860 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,860 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,860 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,860 INFO:Added new Requirements: Deposit: 550.00, Franchise: 1100.00, Mileage Limit: 250
+2025-09-16 19:42:41,861 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,861 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,861 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,861 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,861 INFO:Added new Requirements: Deposit: 650.00, Franchise: 1300.00, Mileage Limit: 250
+2025-09-16 19:42:41,862 INFO:Added new Requirements: Deposit: 650.00, Franchise: 1300.00, Mileage Limit: 250
+2025-09-16 19:42:41,862 INFO:Added new Requirements: Deposit: 650.00, Franchise: 1300.00, Mileage Limit: 250
+2025-09-16 19:42:41,862 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,862 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,863 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,863 INFO:Added new Requirements: Deposit: 500.00, Franchise: 1000.00, Mileage Limit: 200
+2025-09-16 19:42:41,863 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,863 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,864 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,864 INFO:Added new Requirements: Deposit: 300.00, Franchise: 800.00, Mileage Limit: 150
+2025-09-16 19:42:41,864 INFO:Added new Requirements: Deposit: 550.00, Franchise: 1100.00, Mileage Limit: 250
+2025-09-16 19:42:41,865 INFO:Added new Requirements: Deposit: 700.00, Franchise: 1400.00, Mileage Limit: 250
+2025-09-16 19:42:41,865 INFO:Added new CarImages: Image 1 for Car Toyota Camry
+2025-09-16 19:42:41,865 INFO:Added new CarImages: Image 2 for Car Toyota Camry
+2025-09-16 19:42:41,866 INFO:Added new CarImages: Image 3 for Car Honda CR-V
+2025-09-16 19:42:41,866 INFO:Added new CarImages: Image 4 for Car Honda CR-V
+2025-09-16 19:42:41,866 INFO:Added new CarImages: Image 5 for Car Ford Escape
+2025-09-16 19:42:41,867 INFO:Added new CarImages: Image 6 for Car Ford Escape
+2025-09-16 19:42:41,867 INFO:Added new CarImages: Image 7 for Car Nissan Altima
+2025-09-16 19:42:41,867 INFO:Added new CarImages: Image 8 for Car Nissan Altima
+2025-09-16 19:42:41,868 INFO:Added new CarImages: Image 9 for Car Chevrolet Malibu
+2025-09-16 19:42:41,868 INFO:Added new CarImages: Image 10 for Car Chevrolet Malibu
+2025-09-16 19:42:41,868 INFO:Added new CarImages: Image 11 for Car BMW 3 Series
+2025-09-16 19:42:41,868 INFO:Added new CarImages: Image 12 for Car BMW 3 Series
+2025-09-16 19:42:41,869 INFO:Added new CarImages: Image 13 for Car Mercedes-Benz C-Class
+2025-09-16 19:42:41,869 INFO:Added new CarImages: Image 14 for Car Mercedes-Benz C-Class
+2025-09-16 19:42:41,869 INFO:Added new CarImages: Image 15 for Car Audi A4
+2025-09-16 19:42:41,869 INFO:Added new CarImages: Image 16 for Car Audi A4
+2025-09-16 19:42:41,870 INFO:Added new CarImages: Image 17 for Car Volkswagen Golf
+2025-09-16 19:42:41,870 INFO:Added new CarImages: Image 18 for Car Volkswagen Golf
+2025-09-16 19:42:41,870 INFO:Added new CarImages: Image 19 for Car Hyundai Elantra
+2025-09-16 19:42:41,870 INFO:Added new CarImages: Image 20 for Car Hyundai Elantra
+2025-09-16 19:42:41,871 INFO:Added new CarImages: Image 21 for Car Kia Sportage
+2025-09-16 19:42:41,871 INFO:Added new CarImages: Image 22 for Car Kia Sportage
+2025-09-16 19:42:41,871 INFO:Added new CarImages: Image 23 for Car Subaru Forester
+2025-09-16 19:42:41,871 INFO:Added new CarImages: Image 24 for Car Subaru Forester
+2025-09-16 19:42:41,872 INFO:Added new CarImages: Image 25 for Car Toyota RAV4
+2025-09-16 19:42:41,872 INFO:Added new CarImages: Image 26 for Car Toyota RAV4
+2025-09-16 19:42:41,872 INFO:Added new CarImages: Image 27 for Car Honda Accord
+2025-09-16 19:42:41,872 INFO:Added new CarImages: Image 28 for Car Honda Accord
+2025-09-16 19:42:41,873 INFO:Added new CarImages: Image 29 for Car Ford Focus
+2025-09-16 19:42:41,873 INFO:Added new CarImages: Image 30 for Car Ford Focus
+2025-09-16 19:42:41,873 INFO:Added new CarImages: Image 31 for Car Nissan Rogue
+2025-09-16 19:42:41,873 INFO:Added new CarImages: Image 32 for Car Nissan Rogue
+2025-09-16 19:42:41,874 INFO:Added new CarImages: Image 33 for Car Chevrolet Equinox
+2025-09-16 19:42:41,874 INFO:Added new CarImages: Image 34 for Car Chevrolet Equinox
+2025-09-16 19:42:41,874 INFO:Added new CarImages: Image 35 for Car BMW X3
+2025-09-16 19:42:41,874 INFO:Added new CarImages: Image 36 for Car BMW X3
+2025-09-16 19:42:41,875 INFO:Added new CarImages: Image 37 for Car Mercedes-Benz GLC
+2025-09-16 19:42:41,875 INFO:Added new CarImages: Image 38 for Car Mercedes-Benz GLC
+2025-09-16 19:42:41,875 INFO:Added new CarImages: Image 39 for Car Audi Q5
+2025-09-16 19:42:41,875 INFO:Added new CarImages: Image 40 for Car Audi Q5
+2025-09-16 19:42:41,875 INFO:Added new CarImages: Image 41 for Car Volkswagen Tiguan
+2025-09-16 19:42:41,876 INFO:Added new CarImages: Image 42 for Car Volkswagen Tiguan
+2025-09-16 19:42:41,876 INFO:Added new CarImages: Image 43 for Car Hyundai Tucson
+2025-09-16 19:42:41,876 INFO:Added new CarImages: Image 44 for Car Hyundai Tucson
+2025-09-16 19:42:41,877 INFO:Added new CarImages: Image 45 for Car Kia Optima
+2025-09-16 19:42:41,877 INFO:Added new CarImages: Image 46 for Car Kia Optima
+2025-09-16 19:42:41,877 INFO:Added new CarImages: Image 47 for Car Subaru Impreza
+2025-09-16 19:42:41,877 INFO:Added new CarImages: Image 48 for Car Subaru Impreza
+2025-09-16 19:42:41,878 INFO:Added new CarImages: Image 49 for Car Toyota Corolla
+2025-09-16 19:42:41,878 INFO:Added new CarImages: Image 50 for Car Toyota Corolla
+2025-09-16 19:42:41,878 INFO:Added new CarImages: Image 51 for Car Honda Civic
+2025-09-16 19:42:41,878 INFO:Added new CarImages: Image 52 for Car Honda Civic
+2025-09-16 19:42:41,879 INFO:Added new CarImages: Image 53 for Car Ford Fiesta
+2025-09-16 19:42:41,879 INFO:Added new CarImages: Image 54 for Car Ford Fiesta
+2025-09-16 19:42:41,879 INFO:Added new CarImages: Image 55 for Car Nissan Sentra
+2025-09-16 19:42:41,879 INFO:Added new CarImages: Image 56 for Car Nissan Sentra
+2025-09-16 19:42:41,880 INFO:Added new CarImages: Image 57 for Car Chevrolet Impala
+2025-09-16 19:42:41,880 INFO:Added new CarImages: Image 58 for Car Chevrolet Impala
+2025-09-16 19:42:41,880 INFO:Added new CarImages: Image 59 for Car BMW 5 Series
+2025-09-16 19:42:41,880 INFO:Added new CarImages: Image 60 for Car BMW 5 Series
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: Winter Tyres - 50.0
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: City Delivery - 80.0
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: Personal Accident Insurance - 0.0
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: Child Seat - 20.0
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: Second Driver - 0.0
+2025-09-16 19:42:41,881 INFO:Added new OptionalServices: SIM Card - 10.0
+2025-09-16 19:42:41,881 INFO:Added new Seasons: season_1
+2025-09-16 19:42:41,881 INFO:Added new Seasons: season_2
+2025-09-16 19:42:41,881 INFO:Added new Seasons: season_3
+2025-09-16 19:42:41,882 INFO:Added new Seasons: season_4
+2025-09-16 19:42:41,882 INFO:Added new Seasons: season_5
+2025-09-16 19:42:41,882 INFO:Added new Durations: 1 to 4
+2025-09-16 19:42:41,882 INFO:Added new Durations: 5 to 14
+2025-09-16 19:42:41,882 INFO:Added new Durations: 15 to 30
+2025-09-16 19:42:41,882 INFO:Added new Durations: 31 to 999
+2025-09-16 19:42:41,883 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:41,884 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:41,884 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:41,885 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:41,885 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:41,885 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:41,886 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:41,886 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:41,887 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:41,887 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:41,888 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:41,888 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:41,888 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:41,889 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:41,889 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:41,890 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:41,890 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:41,890 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:41,891 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:41,891 INFO:Added new SeasonalPricings: Toyota - Camry - GHI4567 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:41,892 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:41,893 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:41,893 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:41,893 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:41,894 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:41,894 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:41,895 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:41,895 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:41,895 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:41,896 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:41,896 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:41,896 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:41,897 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:41,897 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:41,898 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:41,898 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:41,899 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:41,899 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:41,899 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:41,900 INFO:Added new SeasonalPricings: Honda - CR-V - JKL8910 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:41,900 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:41,901 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:41,901 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:41,901 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:41,902 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:41,902 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:41,903 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:41,903 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:41,903 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:41,904 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:41,904 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:41,905 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:41,905 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:41,905 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:41,906 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:41,906 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:41,907 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:41,907 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:41,907 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:41,908 INFO:Added new SeasonalPricings: Ford - Escape - MNO1234 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:41,908 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:41,909 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:41,909 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:41,910 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:41,910 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:41,910 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:41,911 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:41,911 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:41,912 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:41,912 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:41,912 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:41,913 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:41,913 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:41,914 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:41,914 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:41,914 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:41,915 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:41,915 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:41,916 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:41,916 INFO:Added new SeasonalPricings: Nissan - Altima - PQR5678 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:41,916 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:41,917 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:41,917 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:41,918 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:41,918 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:41,918 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:41,919 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:41,919 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:41,920 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:41,920 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:41,920 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:41,921 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:41,921 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:41,922 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:41,922 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:41,922 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:41,923 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:41,923 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:41,924 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:41,924 INFO:Added new SeasonalPricings: Chevrolet - Malibu - STU9012 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:41,925 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:41,925 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:41,926 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:41,926 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:41,927 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:41,927 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:41,927 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:41,928 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:41,928 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:41,929 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:41,929 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:41,929 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:41,930 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:41,930 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:41,931 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:41,931 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:41,931 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:41,932 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:41,932 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:41,933 INFO:Added new SeasonalPricings: BMW - 3 Series - VWX3456 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:41,933 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:41,934 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:41,934 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:41,934 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:41,935 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:41,935 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:41,936 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:41,936 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:41,936 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:41,937 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:41,937 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:41,937 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:41,938 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:41,938 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:41,939 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:41,939 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:41,939 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:41,940 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:41,940 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:41,941 INFO:Added new SeasonalPricings: Mercedes-Benz - C-Class - YZA7890 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:41,941 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:41,942 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:41,942 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:41,942 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:41,943 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:41,943 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:41,943 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:41,944 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:41,944 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:41,945 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:41,945 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:41,946 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:41,946 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:41,946 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:41,947 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:41,947 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:41,948 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:41,948 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:41,948 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:41,949 INFO:Added new SeasonalPricings: Audi - A4 - BCD1234 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:41,949 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:41,950 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:41,950 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:41,951 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:41,951 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:41,952 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:41,952 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:41,952 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:41,953 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:41,953 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:41,954 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:41,954 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:41,954 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:41,955 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:41,955 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:41,956 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:41,956 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:41,957 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:41,957 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:41,958 INFO:Added new SeasonalPricings: Volkswagen - Golf - EFG5678 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:41,958 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:41,959 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:41,959 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:41,959 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:41,960 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:41,960 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:41,961 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:41,961 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:41,962 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:41,962 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:41,962 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:41,963 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:41,963 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:41,963 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:41,964 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:41,964 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:41,965 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:41,965 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:41,966 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:41,966 INFO:Added new SeasonalPricings: Hyundai - Elantra - HIJ9012 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:41,966 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:41,967 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:41,967 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:41,968 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:41,968 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:41,968 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:41,969 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:41,969 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:41,970 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:41,970 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:41,970 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:41,971 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:41,971 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:41,972 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:41,972 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:41,972 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:41,973 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:41,973 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:41,973 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:41,974 INFO:Added new SeasonalPricings: Kia - Sportage - KLM3456 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:41,974 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:41,975 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:41,975 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:41,976 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:41,976 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:41,976 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:41,977 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:41,977 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:41,978 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:41,978 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:41,978 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:41,979 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:41,979 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:41,980 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:41,980 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:41,980 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:41,981 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:41,981 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:41,982 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:41,982 INFO:Added new SeasonalPricings: Subaru - Forester - NOP7890 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:41,982 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:41,983 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:41,983 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:41,984 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:41,984 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:41,985 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:41,985 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:41,986 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:41,986 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:41,987 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:41,987 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:41,988 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:41,988 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:41,989 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:41,989 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:41,990 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:41,990 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:41,991 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:41,991 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:41,991 INFO:Added new SeasonalPricings: Toyota - RAV4 - QRS1234 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:41,992 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:41,992 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:41,993 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:41,993 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:41,994 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:41,994 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:41,994 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:41,995 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:41,995 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:41,995 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:41,996 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:41,996 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:41,997 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:41,997 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:41,997 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:41,998 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:41,998 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:41,999 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:41,999 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,000 INFO:Added new SeasonalPricings: Honda - Accord - TUV5678 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,000 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,001 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,001 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,001 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,002 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,002 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,002 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,003 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,003 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,004 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,004 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,004 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,005 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,005 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,006 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,006 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,006 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,007 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,007 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,008 INFO:Added new SeasonalPricings: Ford - Focus - WXY9012 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,008 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:42,009 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:42,009 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:42,009 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:42,010 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:42,010 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:42,011 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:42,011 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:42,011 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:42,012 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:42,012 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:42,013 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:42,013 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:42,013 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:42,014 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:42,014 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:42,015 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:42,015 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:42,015 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:42,016 INFO:Added new SeasonalPricings: Nissan - Rogue - ZAB3456 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:42,016 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:42,017 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:42,017 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:42,017 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:42,018 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:42,018 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:42,019 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:42,019 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:42,020 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:42,020 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:42,020 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:42,021 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:42,021 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:42,022 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:42,022 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:42,022 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:42,023 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:42,023 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:42,024 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,024 INFO:Added new SeasonalPricings: Chevrolet - Equinox - CDE7890 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,024 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,025 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,025 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,026 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,026 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,027 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,027 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,027 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,028 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,028 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,028 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,029 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,029 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,030 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,030 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,030 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,031 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,031 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,032 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,032 INFO:Added new SeasonalPricings: BMW - X3 - FGH1234 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,032 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:42,033 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:42,033 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:42,034 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:42,034 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:42,034 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:42,035 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:42,035 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:42,036 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:42,036 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:42,036 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:42,037 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:42,037 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:42,038 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:42,038 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:42,038 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:42,039 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:42,039 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:42,040 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:42,040 INFO:Added new SeasonalPricings: Mercedes-Benz - GLC - IJK5678 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:42,040 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:42,041 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:42,041 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:42,042 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:42,042 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:42,042 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:42,043 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:42,043 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:42,044 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:42,044 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:42,045 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:42,045 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:42,045 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:42,046 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:42,046 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:42,046 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:42,047 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:42,047 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:42,048 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,048 INFO:Added new SeasonalPricings: Audi - Q5 - LMN9012 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,048 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,049 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,049 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,050 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,050 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,051 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,051 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,051 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,052 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,052 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,053 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,053 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,053 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,054 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,054 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,055 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,055 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,055 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,056 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,056 INFO:Added new SeasonalPricings: Volkswagen - Tiguan - OPQ3456 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,056 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:42,057 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:42,057 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:42,058 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:42,058 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:42,059 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:42,059 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:42,060 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:42,060 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:42,060 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:42,061 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:42,061 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:42,062 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:42,062 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:42,062 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:42,063 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:42,063 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:42,064 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:42,064 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:42,065 INFO:Added new SeasonalPricings: Hyundai - Tucson - RST7890 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:42,065 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:42,065 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:42,066 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:42,066 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:42,067 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:42,067 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:42,067 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:42,068 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:42,068 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:42,069 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:42,069 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:42,069 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:42,070 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:42,070 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:42,071 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:42,072 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:42,072 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:42,073 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:42,073 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,074 INFO:Added new SeasonalPricings: Kia - Optima - UVW1234 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,074 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,075 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,075 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,075 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,076 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,076 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,077 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,077 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,077 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,078 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,078 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,079 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,079 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,079 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,080 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,080 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,081 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,081 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,081 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,082 INFO:Added new SeasonalPricings: Subaru - Impreza - XYZ5678 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,082 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:42,083 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:42,083 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:42,083 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:42,084 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:42,084 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:42,085 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:42,085 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:42,085 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:42,086 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:42,086 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:42,087 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:42,087 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:42,087 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:42,088 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:42,088 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:42,089 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:42,089 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:42,089 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:42,090 INFO:Added new SeasonalPricings: Toyota - Corolla - ABC9012 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:42,090 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:42,091 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:42,091 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:42,091 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:42,092 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:42,092 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:42,093 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:42,093 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:42,093 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:42,094 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:42,094 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:42,095 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:42,095 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:42,095 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:42,096 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:42,096 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:42,097 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:42,097 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:42,097 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,098 INFO:Added new SeasonalPricings: Honda - Civic - DEF3456 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,098 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,099 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,099 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,099 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,100 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,100 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,101 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,101 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,101 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,102 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,102 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,103 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,103 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,103 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,104 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,104 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,105 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,105 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,105 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,106 INFO:Added new SeasonalPricings: Ford - Fiesta - GHI7890 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,106 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_1 - 1 to 4 - 50.00
+2025-09-16 19:42:42,107 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_1 - 5 to 14 - 45.00
+2025-09-16 19:42:42,107 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_1 - 15 to 30 - 40.00
+2025-09-16 19:42:42,107 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_1 - 31 to 999 - 35.00
+2025-09-16 19:42:42,108 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_2 - 1 to 4 - 55.00
+2025-09-16 19:42:42,108 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_2 - 5 to 14 - 50.00
+2025-09-16 19:42:42,109 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_2 - 15 to 30 - 45.00
+2025-09-16 19:42:42,109 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_2 - 31 to 999 - 40.00
+2025-09-16 19:42:42,110 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_3 - 1 to 4 - 60.00
+2025-09-16 19:42:42,110 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_3 - 5 to 14 - 55.00
+2025-09-16 19:42:42,110 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_3 - 15 to 30 - 50.00
+2025-09-16 19:42:42,111 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_3 - 31 to 999 - 45.00
+2025-09-16 19:42:42,111 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_4 - 1 to 4 - 50.00
+2025-09-16 19:42:42,112 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_4 - 5 to 14 - 45.00
+2025-09-16 19:42:42,112 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_4 - 15 to 30 - 40.00
+2025-09-16 19:42:42,112 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_4 - 31 to 999 - 35.00
+2025-09-16 19:42:42,113 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_5 - 1 to 4 - 55.00
+2025-09-16 19:42:42,113 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_5 - 5 to 14 - 50.00
+2025-09-16 19:42:42,114 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_5 - 15 to 30 - 45.00
+2025-09-16 19:42:42,114 INFO:Added new SeasonalPricings: Nissan - Sentra - JKL1234 - season_5 - 31 to 999 - 40.00
+2025-09-16 19:42:42,114 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_1 - 1 to 4 - 70.00
+2025-09-16 19:42:42,115 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_1 - 5 to 14 - 65.00
+2025-09-16 19:42:42,115 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_1 - 15 to 30 - 60.00
+2025-09-16 19:42:42,116 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_1 - 31 to 999 - 55.00
+2025-09-16 19:42:42,116 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_2 - 1 to 4 - 75.00
+2025-09-16 19:42:42,116 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_2 - 5 to 14 - 70.00
+2025-09-16 19:42:42,117 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_2 - 15 to 30 - 65.00
+2025-09-16 19:42:42,117 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_2 - 31 to 999 - 60.00
+2025-09-16 19:42:42,118 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_3 - 1 to 4 - 80.00
+2025-09-16 19:42:42,118 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_3 - 5 to 14 - 75.00
+2025-09-16 19:42:42,118 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_3 - 15 to 30 - 70.00
+2025-09-16 19:42:42,119 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_3 - 31 to 999 - 65.00
+2025-09-16 19:42:42,119 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_4 - 1 to 4 - 70.00
+2025-09-16 19:42:42,120 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_4 - 5 to 14 - 65.00
+2025-09-16 19:42:42,120 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_4 - 15 to 30 - 60.00
+2025-09-16 19:42:42,120 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_4 - 31 to 999 - 55.00
+2025-09-16 19:42:42,121 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_5 - 1 to 4 - 75.00
+2025-09-16 19:42:42,121 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_5 - 5 to 14 - 70.00
+2025-09-16 19:42:42,121 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_5 - 15 to 30 - 65.00
+2025-09-16 19:42:42,122 INFO:Added new SeasonalPricings: Chevrolet - Impala - MNO5678 - season_5 - 31 to 999 - 60.00
+2025-09-16 19:42:42,122 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_1 - 1 to 4 - 80.00
+2025-09-16 19:42:42,123 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_1 - 5 to 14 - 75.00
+2025-09-16 19:42:42,123 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_1 - 15 to 30 - 70.00
+2025-09-16 19:42:42,123 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_1 - 31 to 999 - 65.00
+2025-09-16 19:42:42,124 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_2 - 1 to 4 - 85.00
+2025-09-16 19:42:42,124 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_2 - 5 to 14 - 80.00
+2025-09-16 19:42:42,125 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_2 - 15 to 30 - 75.00
+2025-09-16 19:42:42,125 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_2 - 31 to 999 - 70.00
+2025-09-16 19:42:42,126 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_3 - 1 to 4 - 90.00
+2025-09-16 19:42:42,126 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_3 - 5 to 14 - 85.00
+2025-09-16 19:42:42,126 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_3 - 15 to 30 - 80.00
+2025-09-16 19:42:42,127 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_3 - 31 to 999 - 75.00
+2025-09-16 19:42:42,127 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_4 - 1 to 4 - 80.00
+2025-09-16 19:42:42,128 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_4 - 5 to 14 - 75.00
+2025-09-16 19:42:42,128 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_4 - 15 to 30 - 70.00
+2025-09-16 19:42:42,128 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_4 - 31 to 999 - 65.00
+2025-09-16 19:42:42,129 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_5 - 1 to 4 - 85.00
+2025-09-16 19:42:42,129 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_5 - 5 to 14 - 80.00
+2025-09-16 19:42:42,130 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_5 - 15 to 30 - 75.00
+2025-09-16 19:42:42,130 INFO:Added new SeasonalPricings: BMW - 5 Series - PQR9012 - season_5 - 31 to 999 - 70.00
+2025-09-16 19:42:42,131 INFO:Added new LocationPercentage: Batumi - 35.00%
+2025-09-16 19:42:42,131 INFO:Added new LocationPercentage: Kutaisi - 0.00%

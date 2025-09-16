@@ -1,0 +1,6 @@
+﻿id,season_name,start_month,start_day,end_month,end_day
+1,season_1,01,01,04,14
+2,season_2,04,15,05,31
+3,season_3,06,01,08,31
+4,season_4,09,01,10,14
+5,season_5,10,15,12,31
